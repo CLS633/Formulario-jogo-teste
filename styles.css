@@ -1,0 +1,131 @@
+:root {
+  --darkanimated: #2A004E;
+  --darkanimated-purple: #500073;
+  --darkanimated-orange: #C62300;
+  --orange-type-darkanimated: #F14A00;
+
+
+  --dark-dark: #1A3636;
+  --dark-gray: #40534C;
+  --dark-light: #677D6A;
+  --dark-contrast: #D6BD98;
+
+  
+  --bitsand-orange: #FF9B00;
+  --bitsand-yellow: #FFE100;
+  --bitsand-yellow-black: #FFC900;
+  --bitsand-green: #40f10a;
+
+
+  --bit-ocean: #03A6A1;
+  --bit-sand: #FFE3BB;
+  --bit-sand-burned: #FFA673;
+  --bit-orange: #FF4F0F;
+
+  
+  --sky-light-blue: #52D3D8;
+  --sky-mediun-blue: #3887BE;
+  --sky-black-blue: #38419D;
+  --sky-ultrablack-blue: #200E3A;
+
+}
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  color: var(--orange-type-dark);
+}
+
+body {
+  box-sizing: border-box;
+display: flex;
+flex-direction: column;
+ background-color: var(--dark-dark);
+ height: 100vh;
+}
+
+form {
+  height: 70%;
+  width: 42%;
+  display: grid;
+  grid-template-areas: 
+  "    nome     nome"
+  "classe classe    "
+  "modo   dificuldade"
+  " botao      botao "
+  ;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  background-color: #677D6A;
+  border-radius: 5px;
+}
+
+main {
+  height: 110vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  
+  height: 8vh;
+  text-align: center;
+}
+
+.Nome {
+  grid-area: nome;
+  width: 90%;
+}
+.Classe {
+  grid-area: classe;
+  width: 90%;
+}
+.Modo {
+  width: 80%;
+  grid-area: modo;
+}
+.Dificuldade {
+  grid-area: dificuldade;
+  width: 80%;
+}
+.Botao {
+  grid-area: botao;
+  width: 90%;
+}
+.Botao,.Classe,.Dificuldade,.Modo,.Nome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+input, button {
+  border-radius: 12px;
+}
+label {
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  form {
+    height: 100%;
+    width: 100%;
+  }
+}
+@media (max-width: 380px) {
+  form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .Botao,.Classe,.Dificuldade,.Modo,.Nome {
+    width: 90%;
+  }
+
+}
